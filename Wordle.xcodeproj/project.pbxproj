@@ -7,6 +7,27 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		BB0001000000000000000000 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0001000000000000000000 /* AppState.swift */; };
+		BB0002000000000000000000 /* Tip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0002000000000000000000 /* Tip.swift */; };
+		BB0003000000000000000000 /* PostpartumWeek.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0003000000000000000000 /* PostpartumWeek.swift */; };
+		BB0004000000000000000000 /* TipContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0004000000000000000000 /* TipContent.swift */; };
+		BB0005000000000000000000 /* PostpartumContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0005000000000000000000 /* PostpartumContent.swift */; };
+		BB0006000000000000000000 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0006000000000000000000 /* HomeViewModel.swift */; };
+		BB0007000000000000000000 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0007000000000000000000 /* NotificationService.swift */; };
+		BB0008000000000000000000 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0008000000000000000000 /* AppColors.swift */; };
+		BB0009000000000000000000 /* CardModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0009000000000000000000 /* CardModifier.swift */; };
+		BB000A000000000000000000 /* CategoryBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000A000000000000000000 /* CategoryBadge.swift */; };
+		BB000B000000000000000000 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000B000000000000000000 /* OnboardingView.swift */; };
+		BB000C000000000000000000 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000C000000000000000000 /* HomeView.swift */; };
+		BB000D000000000000000000 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000D000000000000000000 /* TodayView.swift */; };
+		BB000E000000000000000000 /* WeekSummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000E000000000000000000 /* WeekSummaryCard.swift */; };
+		BB000F000000000000000000 /* DailyTipCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000F000000000000000000 /* DailyTipCard.swift */; };
+		BB0010000000000000000000 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0010000000000000000000 /* TimelineView.swift */; };
+		BB0011000000000000000000 /* WeekDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0011000000000000000000 /* WeekDetailView.swift */; };
+		BB0012000000000000000000 /* BrowseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0012000000000000000000 /* BrowseView.swift */; };
+		BB0013000000000000000000 /* CategoryTipsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0013000000000000000000 /* CategoryTipsView.swift */; };
+		BB0014000000000000000000 /* TipRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0014000000000000000000 /* TipRowView.swift */; };
+		BB0015000000000000000000 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0015000000000000000000 /* SettingsView.swift */; };
 		1075C9F327EBD74B001E10E7 /* WordleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1075C9F227EBD74B001E10E7 /* WordleApp.swift */; };
 		1075C9F527EBD74B001E10E7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1075C9F427EBD74B001E10E7 /* ContentView.swift */; };
 		1075C9FA27EBD750001E10E7 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1075C9F927EBD750001E10E7 /* Preview Assets.xcassets */; };
@@ -15,6 +36,27 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AA0001000000000000000000 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA0002000000000000000000 /* Tip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tip.swift; sourceTree = "<group>"; };
+		AA0003000000000000000000 /* PostpartumWeek.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostpartumWeek.swift; sourceTree = "<group>"; };
+		AA0004000000000000000000 /* TipContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipContent.swift; sourceTree = "<group>"; };
+		AA0005000000000000000000 /* PostpartumContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostpartumContent.swift; sourceTree = "<group>"; };
+		AA0006000000000000000000 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		AA0007000000000000000000 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA0008000000000000000000 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		AA0009000000000000000000 /* CardModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardModifier.swift; sourceTree = "<group>"; };
+		AA000A000000000000000000 /* CategoryBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBadge.swift; sourceTree = "<group>"; };
+		AA000B000000000000000000 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		AA000C000000000000000000 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA000D000000000000000000 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		AA000E000000000000000000 /* WeekSummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekSummaryCard.swift; sourceTree = "<group>"; };
+		AA000F000000000000000000 /* DailyTipCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyTipCard.swift; sourceTree = "<group>"; };
+		AA0010000000000000000000 /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
+		AA0011000000000000000000 /* WeekDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekDetailView.swift; sourceTree = "<group>"; };
+		AA0012000000000000000000 /* BrowseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseView.swift; sourceTree = "<group>"; };
+		AA0013000000000000000000 /* CategoryTipsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryTipsView.swift; sourceTree = "<group>"; };
+		AA0014000000000000000000 /* TipRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipRowView.swift; sourceTree = "<group>"; };
+		AA0015000000000000000000 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		1075C9EF27EBD74B001E10E7 /* Wordle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wordle.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1075C9F227EBD74B001E10E7 /* WordleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordleApp.swift; sourceTree = "<group>"; };
 		1075C9F427EBD74B001E10E7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -53,6 +95,10 @@
 		1075C9F127EBD74B001E10E7 /* Wordle */ = {
 			isa = PBXGroup;
 			children = (
+				CC0001000000000000000001 /* Models */,
+				CC0002000000000000000002 /* ViewModels */,
+				CC0003000000000000000003 /* Services */,
+				CC0004000000000000000004 /* Views */,
 				1075C9F227EBD74B001E10E7 /* WordleApp.swift */,
 				1075C9F427EBD74B001E10E7 /* ContentView.swift */,
 				1075CA0227EBD899001E10E7 /* Assets.xcassets */,
@@ -68,6 +114,103 @@
 				1075C9F927EBD750001E10E7 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		CC0001000000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA0001000000000000000000 /* AppState.swift */,
+				AA0002000000000000000000 /* Tip.swift */,
+				AA0003000000000000000000 /* PostpartumWeek.swift */,
+				AA0004000000000000000000 /* TipContent.swift */,
+				AA0005000000000000000000 /* PostpartumContent.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CC0002000000000000000002 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA0006000000000000000000 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		CC0003000000000000000003 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA0007000000000000000000 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CC0005000000000000000005 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AA0008000000000000000000 /* AppColors.swift */,
+				AA0009000000000000000000 /* CardModifier.swift */,
+				AA000A000000000000000000 /* CategoryBadge.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CC0006000000000000000006 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				AA000B000000000000000000 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		CC0007000000000000000007 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				AA000C000000000000000000 /* HomeView.swift */,
+				AA000D000000000000000000 /* TodayView.swift */,
+				AA000E000000000000000000 /* WeekSummaryCard.swift */,
+				AA000F000000000000000000 /* DailyTipCard.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		CC0008000000000000000008 /* Timeline */ = {
+			isa = PBXGroup;
+			children = (
+				AA0010000000000000000000 /* TimelineView.swift */,
+				AA0011000000000000000000 /* WeekDetailView.swift */,
+			);
+			path = Timeline;
+			sourceTree = "<group>";
+		};
+		CC0009000000000000000009 /* Browse */ = {
+			isa = PBXGroup;
+			children = (
+				AA0012000000000000000000 /* BrowseView.swift */,
+				AA0013000000000000000000 /* CategoryTipsView.swift */,
+				AA0014000000000000000000 /* TipRowView.swift */,
+			);
+			path = Browse;
+			sourceTree = "<group>";
+		};
+		CC000A00000000000000000A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA0015000000000000000000 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CC0004000000000000000004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CC0005000000000000000005 /* Shared */,
+				CC0006000000000000000006 /* Onboarding */,
+				CC0007000000000000000007 /* Home */,
+				CC0008000000000000000008 /* Timeline */,
+				CC0009000000000000000009 /* Browse */,
+				CC000A00000000000000000A /* Settings */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -142,6 +285,27 @@
 			buildActionMask = 2147483647;
 			files = (
 				1075C9F527EBD74B001E10E7 /* ContentView.swift in Sources */,
+				BB0001000000000000000000 /* AppState.swift in Sources */,
+				BB0002000000000000000000 /* Tip.swift in Sources */,
+				BB0003000000000000000000 /* PostpartumWeek.swift in Sources */,
+				BB0004000000000000000000 /* TipContent.swift in Sources */,
+				BB0005000000000000000000 /* PostpartumContent.swift in Sources */,
+				BB0006000000000000000000 /* HomeViewModel.swift in Sources */,
+				BB0007000000000000000000 /* NotificationService.swift in Sources */,
+				BB0008000000000000000000 /* AppColors.swift in Sources */,
+				BB0009000000000000000000 /* CardModifier.swift in Sources */,
+				BB000A000000000000000000 /* CategoryBadge.swift in Sources */,
+				BB000B000000000000000000 /* OnboardingView.swift in Sources */,
+				BB000C000000000000000000 /* HomeView.swift in Sources */,
+				BB000D000000000000000000 /* TodayView.swift in Sources */,
+				BB000E000000000000000000 /* WeekSummaryCard.swift in Sources */,
+				BB000F000000000000000000 /* DailyTipCard.swift in Sources */,
+				BB0010000000000000000000 /* TimelineView.swift in Sources */,
+				BB0011000000000000000000 /* WeekDetailView.swift in Sources */,
+				BB0012000000000000000000 /* BrowseView.swift in Sources */,
+				BB0013000000000000000000 /* CategoryTipsView.swift in Sources */,
+				BB0014000000000000000000 /* TipRowView.swift in Sources */,
+				BB0015000000000000000000 /* SettingsView.swift in Sources */,
 				1075C9F327EBD74B001E10E7 /* WordleApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -200,7 +364,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -255,7 +419,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -287,8 +451,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				INFOPLIST_KEY_CFBundleDisplayName = "Beside Her";
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.kevin-gilbert.Wordle";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Beside Her";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -317,8 +482,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				INFOPLIST_KEY_CFBundleDisplayName = "Beside Her";
 				PRODUCT_BUNDLE_IDENTIFIER = "dev.kevin-gilbert.Wordle";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Beside Her";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
